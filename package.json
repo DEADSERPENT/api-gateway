@@ -20,7 +20,7 @@
   "dependencies": {
     "@fastify/reply-from": "12.8.0",
     "fastify": "5.12.7",
-    "ioredis": "6.0.0",
+    "ioredis": "6.1.1",
     "jose": "6.2.14"
   },
   "devDependencies": {
